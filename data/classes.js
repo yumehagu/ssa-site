@@ -15,7 +15,7 @@
     フォームの日程を入れ替えたら、ここも同じ日に入れ替える（運用：代表から次回の体験日を受けたら、必ずHPとフォームの両方を更新。各クラス3件ずつ掲載。ページの表示も各クラス最大3件）
 */
 window.SSA_CLASSES = {
-  asof: "2026-10-07",
+  asof: "2026-12-09",
   trials: [
     { date: "2026-12-16", cls: "U10", time: "17:15–18:15", venue: "西部体育館",       form: "【秋田市｜U10（小2〜4）】12/16（水）17:15-18:15 西部体育館" },
     { date: "2026-12-23", cls: "U10", time: "17:15–18:15", venue: "スカイドーム",     form: "【秋田市｜U10（小2〜4）】12/23（水）17:15-18:15 スカイドーム" },
@@ -33,14 +33,14 @@ window.SSA_CLASSES = {
       note: "主な会場：新屋運動広場・県営トレーニングセンター・スカイドーム ほか",
       classes: [
         { name: "U10", target: "小2〜4", capacity: 14, slots: [
-          { day: "水", time: "17:10–18:10", status: "ok" },
-          { day: "木", time: "18:25–19:25", status: "full" },
-          { day: "金", time: "17:10–18:10", status: "few", left: 1 }
+          { day: "水", time: "17:10–18:10", status: "few", left: 3 },
+          { day: "木", time: "18:25–19:25", status: "few", left: 2 },
+          { day: "金", time: "17:10–18:10", status: "few", left: 2 }
         ]},
         { name: "U12", target: "小5・6", capacity: 16, slots: [
           { day: "水", time: "18:20–19:25", status: "full" },
           { day: "木", time: "19:40–20:45", status: "full" },
-          { day: "金", time: "18:20–19:25", status: "few", left: 3 }
+          { day: "金", time: "18:20–19:25", status: "few", left: 2 }
         ]},
         { name: "U15", target: "中1〜3", capacity: 18, slots: [
           { day: "水", time: "19:40–20:50", status: "full" },
