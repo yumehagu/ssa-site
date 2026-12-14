@@ -477,6 +477,7 @@ footer.site .links{display:flex;flex-wrap:wrap;gap:6px 18px}
 .apply .btn[type=submit]{width:100%;min-height:54px;font-size:1.05rem;border:0;cursor:pointer}
 .apply .btn[disabled]{opacity:.6;cursor:wait}
 .apply-done{margin-top:14px;line-height:1.8}
+.away-note{margin:0 auto 20px;max-width:760px;padding:12px 16px;border:1px solid var(--turf);border-radius:8px;background:#fff;line-height:1.7;font-size:.95rem}
 .apply-done .h3{color:var(--turf)}
 @media (max-width:760px){.apply{padding:20px 16px;margin-top:24px}}
 /* 第17版：お申し込み欄はページ最後（写真の上）に置く。暗い背景の上なので文字色を戻す */
@@ -764,6 +765,8 @@ footer.site .links{display:flex;flex-wrap:wrap;gap:6px 18px}
       <h2 class="h2" id="trial-title">次回の無料体験</h2>
       <p class="lead"><span class="nw">お子さまの学年から、</span><span class="nw">ご希望の体験日をお選びください。</span><br><span class="nw">実際のトレーニングを無料で体験できます。</span><span class="nw">体験後に入会を決める必要はありません。</span></p>
     </div>
+    <!-- 旅行中の返信のお知らせ（2026-12-15掲載・12/23に外す） -->
+    <p class="away-note">12月16日（水）〜22日（火）にいただいたお申し込み・お問い合わせへのご返信は、12月23日（水）以降に順次いたします。ご了承ください。</p>
     <div class="trial-grid" id="trial-grid"></div>
     <noscript><p class="note">日程は、体験申込フォームでご確認ください。</p></noscript>
     <div class="trial-foot">
@@ -836,7 +839,9 @@ footer.site .links{display:flex;flex-wrap:wrap;gap:6px 18px}
       </form>
       <div class="apply-done" id="apply-done" hidden tabindex="-1">
         <p class="h3">お申し込みを受け付けました。</p>
-        <p>ありがとうございます。内容を確認のうえ、3日以内に ssa@yumehagu.net よりメールでご連絡いたします。<br>3日以内にメールが届かない場合は、迷惑メールフォルダをご確認のうえ、お手数ですが ssa@yumehagu.net まで再度ご連絡ください。</p>
+        <!-- 旅行中の返信のお知らせ（2026-12-15掲載・12/23に外す） -->
+        <p><strong>12月16日（水）〜22日（火）にいただいたお申し込み・お問い合わせへのご返信は、12月23日（水）以降に順次いたします。ご了承ください。</strong></p>
+        <p>ありがとうございます。上記の期間を除き、内容を確認のうえ3日以内に ssa@yumehagu.net よりメールでご連絡いたします。<br>3日以内にメールが届かない場合は、迷惑メールフォルダをご確認のうえ、お手数ですが ssa@yumehagu.net まで再度ご連絡ください。</p>
       </div>
     </div>
     <a class="tlink" href="#trial">無料体験の日程を見る</a>
